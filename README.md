@@ -1,10 +1,13 @@
 # Deteksi Kerusakan Permukaan Kayu
+Anggota Kelompok
+Arsyadillah Fahran Daniswara (24.0504.0009)
+Muhammad Wildan Ashidiqi (24.0504.0010)
 
 Prototipe web untuk mengklasifikasikan foto permukaan kayu menjadi **normal**, **retak**, atau **berlubang** dengan analisis tekstur (GLCM), deteksi tepi (Canny), dan segmentasi kontras lokal. Metode berbasis aturan, tanpa deep learning.
 
 Proyek final mata kuliah Pengolahan Citra Digital.
 
-**Demo online:** _(isi dengan tautan Streamlit setelah deploy)_
+**Demo online:** _https://prototype-deteksi-kerusakan-kayu-5gnkvbwdnw4sqh8sgwlhga.streamlit.app/_
 
 ## Fitur
 
@@ -74,7 +77,3 @@ Pada 5 citra uji, K3 mencapai 4/5 (80%) dengan waktu rata-rata sekitar 84 ms per
 - Lubang yang sangat kecil dapat tidak terdeteksi; lubang yang sangat besar dapat menghasilkan mask berbentuk cincin.
 - Ambang ditentukan dari data pengembangan yang kecil (3 citra retak dan 3 citra berlubang), sehingga rentan terhadap data baru.
 - Prototipe ini untuk keperluan akademik, bukan untuk inspeksi kualitas produksi.
-
-## Lisensi
-
-Isi bagian ini sesuai kebutuhan (misalnya MIT), atau hapus jika repositori hanya untuk keperluan kuliah.
